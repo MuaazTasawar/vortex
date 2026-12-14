@@ -1,3 +1,25 @@
+# Build output
 /target
+
+# Local configuration and secrets
 .env
+.env.*
+!.env.example
+
+# Runtime data (write-ahead log segments, local scratch)
+/data
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Profiling output
+perf.data*
+flamegraph.svg
+
+# Local WASM experiments
 *.wasm.local
+*.log

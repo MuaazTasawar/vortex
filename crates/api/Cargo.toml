@@ -3,6 +3,11 @@ name = "api"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
+description = "Eddyline gateway: HTTP/WebSocket API for the Eddyline stream-processing engine"
+
+[[bin]]
+name = "eddyline"
+path = "src/main.rs"
 
 [dependencies]
 anyhow.workspace = true
